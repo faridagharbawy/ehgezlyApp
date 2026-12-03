@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "15660809984",
+    "project_id": "ehgezly-app",
+    "storage_bucket": "ehgezly-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:15660809984:android:0291851e5edbc3e5533de5",
+        "android_client_info": {
+          "package_name": "com.example.ehgezly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsTtVSnD_aCKqL0MpCTjm-IoKG397E1vg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
