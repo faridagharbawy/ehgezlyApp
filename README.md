@@ -6,9 +6,8 @@ Ehgezly (*"book it for me"* in Egyptian Arabic) is a cross-platform mobile app b
 
 | Login | Home | Reservation | My Bookings |
 |:---:|:---:|:---:|:---:|
-| ![Login](screenshots/login.png) | ![Home](screenshots/home.png) | ![Reservation](screenshots/reservation.png) | ![My Bookings](screenshots/my_bookings.png) |
+| ![Login](screenshots/login.png) | ![Home](screenshots/home2.png) | ![Reservation](screenshots/reservation.png) | ![My Bookings](screenshots/my_bookings.png) |
 
-> Add your own screenshots to a `screenshots/` folder and keep the file names above (or update the links).
 
 ## Features
 
